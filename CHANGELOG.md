@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-30 — Planning the complete article
+
+- Start research papers with five or six main figures. Respect explicit counts and local edits.
+- Add an author-facing comparison by study type, a five-figure worked plan,
+  chart and colour decisions and a print and source checklist.
+- Add an optional exact main-figure count to the map checker. Test the
+  published distributions and the effect of excluding image-only figures.
+
 ## 2026-12-30 — Main and supporting evidence
 
 - Explain how to prioritize a comparison, retain evidence that changes the

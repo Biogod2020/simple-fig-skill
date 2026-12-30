@@ -43,6 +43,15 @@ submission compliance.
 
 ## Plan only what the task needs
 
+For a new full research article, start with **5–6 numbered main figures**.
+Use **five** for one method and a small number of connected findings. Give a
+sixth its own page when an independent result needs a different comparison or
+population. Honour the author's explicit count. Preserve existing numbering on
+local edits. Count Extended Data and supplementary figures separately. This is
+a house preference, not a journal rule. Start with
+[planning-a-figure-set.md](references/planning-a-figure-set.md) for the worked
+five-figure structure, empirical reference ranges, plot choices and final checks.
+
 For a paper-wide revision, a main-versus-supporting decision or a density
 review, use [main-and-supporting-figures.md](references/main-and-supporting-figures.md).
 When matching publications, pair a published main figure with a related
@@ -50,7 +59,8 @@ check from the same paper. Count
 lettered groups, quantitative groups and actual chart areas separately.
 Track each move through the manuscript, captions and source data. The guide
 links to a 27-paper sample and an optional standard-library consistency check.
-Use the sample for comparison, never as a target mix of plots or panel count.
+Use the sample to calibrate density by study type. Let the data determine the plot type.
+For a specified full-paper count run the map checker with e.g. `--main-count 5`.
 
 For a new or substantially rearranged multi-panel figure, read
 [evidence-design.md](references/evidence-design.md). Record a compact brief:

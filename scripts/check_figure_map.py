@@ -69,10 +69,17 @@ def _describe(figures: Inventories) -> dict:
     return result
 
 
-def check_map(before: Path, after: Path, moves: Path) -> dict:
+def check_map(before: Path, after: Path, moves: Path, *, main_count: int | None = None) -> dict:
     """Reject broken handoffs and report descriptive counts for the declared scope."""
     old = _inventory(before)
     new = _inventory(after)
+    if main_count is not None:
+        if main_count < 1:
+            raise ValueError("The requested main figure count must be positive")
+        numbers = sorted(int(key[1:]) for key in new if key.startswith("F"))
+        if len(numbers) != main_count or numbers[-1] != main_count:
+            found = ", ".join(f"F{number}" for number in numbers) or "none"
+            raise ValueError(f"Expected main figures F1 through F{main_count}, found {found}")
     sources = {item for panels in old.values() for item in panels}
     targets = {item for panels in new.values() for item in panels}
     seen: set[str] = set()
@@ -128,9 +135,14 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     for key in ("before", "after", "moves"):
         parser.add_argument(key, type=Path)
+    parser.add_argument(
+        "--main-count",
+        type=int,
+        help="Check the complete new main sequence F1 to FN for an explicit author request.",
+    )
     args = parser.parse_args()
     try:
-        report = check_map(args.before, args.after, args.moves)
+        report = check_map(args.before, args.after, args.moves, main_count=args.main_count)
     except (ValueError, OSError, csv.Error) as error:
         print(error, file=sys.stderr)
         return 1

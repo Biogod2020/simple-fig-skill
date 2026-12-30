@@ -62,6 +62,32 @@ class FigureMapTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "missing core"):
             check_map(*self.paths)
 
+    def test_requested_five_ignores_companion_panels(self) -> None:
+        with (
+            self.paths[1].open("a", encoding="utf-8") as a,
+            self.paths[2].open("a", encoding="utf-8") as moves,
+        ):
+            for i in range(2, 6):
+                a.write(f"F{i}\ta\t1\tSynthetic comparison {i}\n")
+                moves.write(f"+\tF{i}a\tcore\tF{i}\tDemonstrate a distinct test\n")
+            a.write("E1\ta\t4\tCompanion view\n")
+            moves.write("+\tE1a\tcheck\tF5\tInspect subsets\n")
+        report = check_map(*self.paths, main_count=5)["after"]
+        self.assertEqual(
+            [report[x]["figures"] for x in ("main", "extended", "supplement")], [5, 1, 1]
+        )
+        with self.assertRaisesRegex(ValueError, "through F6"):
+            check_map(*self.paths, main_count=6)
+        self.change(1, "F2\t", "F7\t")
+        with self.assertRaisesRegex(ValueError, "through F5"):
+            check_map(*self.paths, main_count=5)
+
+    def test_exact_count_is_opt_in(self) -> None:
+        check_map(*self.paths)
+        check_map(*self.paths, main_count=1)
+        with self.assertRaisesRegex(ValueError, "positive"):
+            check_map(*self.paths, main_count=0)
+
     def test_no_silent_loss(self) -> None:
         self.change(0, "abcde\t1 0 5 0 0", "abcdef\t1 0 5 0 0 1")
         with self.assertRaisesRegex(ValueError, "Missing old panels.*F1f"):
