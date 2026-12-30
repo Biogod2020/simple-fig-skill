@@ -2,6 +2,8 @@
 
 整理于 2026-10-28。来源是一篇“agent 建库 + 资源 + 使用”论文的 Fig.1（总览）与 Fig.2（建库机制与核对）多轮重绘，作者最终认可。这里只记录可迁移的设计判断，不包含原项目的数据、图像、路径或数字；文中数字示例均为占位。与 [composition-from-approved-work.md](composition-from-approved-work.md) 和 [session-lessons.md](session-lessons.md) 互补。
 
+下述分工适用于这篇资源论文。实验方法的总览图也可以跟踪真实输入直到一个必要的测量结果。整套图的选择原则见[主图、扩展图和补图](main-and-supporting-figures.md)。
+
 ## 1. 两张图的分工
 
 | 图 | 只回答 | 不放 |

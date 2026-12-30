@@ -54,8 +54,10 @@ panel spans cells; do not force every panel to match the hero's dimensions.
 Colorbars, insets and intentionally different-width panels need documented
 layout decisions, not a looser global tolerance.
 
-Use whitespace and alignment instead of rounded-card grids. Keep one short
-panel title, and move interpretation to the caption. Directly label short,
+Use whitespace and alignment. Give each comparison a short title or shared
+labels. Put the finding in the caption. For decisions spanning multiple figures
+see [main and supporting figures](main-and-supporting-figures.md).
+Directly label short,
 spatially stable series; otherwise use one quiet shared legend. Never reserve
 an entire extra panel for a legend automatically.
 

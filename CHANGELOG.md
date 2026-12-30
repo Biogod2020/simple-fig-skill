@@ -1,5 +1,18 @@
 # Changelog
 
+## 2026-12-30 — Main and supporting evidence
+
+- Explain how to prioritize a comparison, retain evidence that changes the
+  conclusion, and move systematic checks to a discoverable companion figure.
+- Add 27 published pairs with DOI, exact locations and manual codes. Quantify
+  panels, quantitative groups and chart areas separately. Treat descriptive
+  counts as reference observations.
+- Add an optional, dependency-free map checker, example tables using the
+  existing synthetic case, and tests for missing controls and broken links
+  between declared panel IDs. The checker does not inspect the artwork.
+- Allow shared matrix labels. Scope the workflow-only overview to its resource
+  example. No manuscript, experimental data or third-party artwork is included.
+
 ## 2026-10-28 — Overview and mechanism figures
 
 - Add `references/overview-and-mechanism-figures.md`, distilled from an

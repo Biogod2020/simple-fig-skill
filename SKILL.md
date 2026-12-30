@@ -1,6 +1,6 @@
 ---
 name: simple-fig-skill
-description: Create or restyle scientific paper figures with restrained ML/Nature-inspired design, concrete agent workflows, concise direct labels, editable vectors with raster scientific assets, and final-size PDF checks. Use for method diagrams, benchmark comparisons, multi-panel results, and image-plus-result panels, especially when refining existing figures against published examples.
+description: Create or restyle scientific paper figures with restrained ML/Nature-inspired design, concrete agent workflows, concise direct labels, editable vectors with raster scientific assets, and final-size PDF checks. Use for method diagrams, benchmark comparisons, multi-panel results, aligned images and measurements, or full figure sets. Apply when matching published examples, revising visual hierarchy or density, or deciding what belongs in main figures, Extended Data and supplements.
 ---
 
 # Simple Fig
@@ -12,8 +12,9 @@ submission compliance.
 
 ## Design decisions
 
-- Give each figure one scientific question. Each lettered panel has exactly
-  one short title immediately after `a`, `b`, `c`, etc. Do not add a visible
+- Give each figure one scientific question. Give each panel a clear entry.
+  Usually place one short title after `a`, `b`, `c`, etc. Aligned montages can share
+  row and column headers when these already identify the comparison. Avoid a visible
   figure-wide banner, a second panel subtitle, decorative status badges, or prose footers
   inside the artwork. Keep axes, legends, process labels and necessary data
   annotations; these are not extra titles. Put explanations in the caption.
@@ -32,15 +33,24 @@ submission compliance.
   Increase density through meaningful objects, operations, decisions and
   evidence, not longer paragraphs or invented branches. Professional and
   individually composed does not mean hand-drawn or deliberately misaligned.
-- Start with 2–4 panels when useful, but choose count and proportions from the
-  content. Give the decisive result or real image the principal visual area.
-  Do not force every task into a three-panel template. A schematic is not
-  automatically panel a; distinguish setup, effect, control and failure boundary.
+- Begin with the comparison, specimen or mechanism that resolves the
+  question. Give it enough space to read at publication width. Keep essential
+  controls, sign reversals and changes of denominator visible together.
+  Choose panel count and proportions from the evidence and intended reading order.
 - Use the palette and spacing in [style-guide.md](references/style-guide.md)
   when creating a new design. Preserve existing semantic palettes for masks,
   quantitative heatmaps, and other encoded scientific data.
 
 ## Plan only what the task needs
+
+For a paper-wide revision, a main-versus-supporting decision or a density
+review, use [main-and-supporting-figures.md](references/main-and-supporting-figures.md).
+When matching publications, pair a published main figure with a related
+check from the same paper. Count
+lettered groups, quantitative groups and actual chart areas separately.
+Track each move through the manuscript, captions and source data. The guide
+links to a 27-paper sample and an optional standard-library consistency check.
+Use the sample for comparison, never as a target mix of plots or panel count.
 
 For a new or substantially rearranged multi-panel figure, read
 [evidence-design.md](references/evidence-design.md). Record a compact brief:
@@ -72,10 +82,10 @@ counts, height ratios, chart choices or numerical results to unrelated work.
 For an overview figure paired with a mechanism/validation figure (for example a
 resource or agent paper's Fig.1 and Fig.2), read
 [overview-and-mechanism-figures.md](references/overview-and-mechanism-figures.md):
-workflow only in the overview and every metric in the mechanism figure; grey
-grounds only for workflow stages; how to show an automatic loop versus one human
-review; flat icons from [minicons.py](scripts/minicons.py); and offering three
-conceptually different redesigns after a rejection.
+the worked resource example reserves its first figure for the workflow
+and its second for metrics. Apply that split when those are the two questions.
+A methods overview can instead trace a real input through to the measurement
+that defines the task. See also [minicons.py](scripts/minicons.py).
 
 For a substantial redraw after an aesthetic rejection, read
 [composition-from-approved-work.md](references/composition-from-approved-work.md).
@@ -118,11 +128,11 @@ actual denominator and cutoff; do not alter values to manufacture a trend.
 
 ## Draw and refine
 
-1. Choose one short title and a coherent evidence role per panel; related
-   images and quantitative views can share it. Remove a panel only
-   when it adds no necessary inference; a second metric is not automatically a
-   second scientific argument. Put caveats in the caption unless essential to
-   interpreting a mark. Match panel order to the evidence, not to a stock grid.
+1. Give each panel a coherent evidence role. Related images and quantitative
+   views can share a title. Remove redundant detail only after tracing what
+   inference would be lost. Keep any condition that changes the interpretation
+   visible and explain it in the caption. Put the main finding in its first
+   sentence. Review the whole set at thumbnail size before the final-width check.
 2. Reuse appropriate images without changing their geometry, scale bars,
    coordinate alignment, or encoded colors. Keep originals intact; edit copies.
    Rebind legacy examples to the final source/run before making new claims.

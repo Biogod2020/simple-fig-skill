@@ -4,9 +4,9 @@ Use this as a starting style, adapting proportions to the actual evidence.
 
 ## Typography and hierarchy
 
-One bold panel letter followed by one short regular or semibold title. Usually
-use a 2–5-word noun phrase; do not trade away scientific precision just to
-satisfy a word count. No visible overall banner, secondary subtitle, or
+Use a bold panel letter and usually a short regular or semibold title.
+In aligned image rows or repeated comparisons, a shared row or column label
+can supply the title. Choose a precise phrase that reads at final width. No visible overall banner, secondary subtitle, or
 explanatory paragraph inside the figure. A caption outside the artwork may
 explain the scientific claim, definitions and limitations.
 

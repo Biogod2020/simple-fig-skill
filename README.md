@@ -8,7 +8,19 @@
 
 上图只演示设计：主结果占据上半部，下方分别解释对照设计与失效边界，保留负向子组。**所有数字都是人为构造的演示值，不是实验结果。** [图注与数据说明](examples/evidence-design.md)。
 
-## 本轮制图经验已纳入
+## 先决定哪些证据值得占主图
+
+让读者一眼看到主要比较、变化幅度和会改变结论的条件。完整分层和核查细节可以单独展开。大改稿时可从下面三处开始。
+
+- [主图、扩展图和补图怎样分工](references/main-and-supporting-figures.md)给出删图试验、图像与定量结果的阅读顺序、成稿检查方法。
+- [27 篇论文的主图与支持图配对](references/placement-sample.md)可直接定位原文图号。附[逐篇编码](references/placement-sample.tsv)，区分字母分图、带定量结果的分图和实际坐标区。
+- [迁移检查脚本](scripts/check_figure_map.py)根据人工填写的[三张示例表](examples/figure-map/)查漏项。把已标明会改变结论的证据只放进补图时会报错。可用已有 Python 3.10+ 运行，无需额外依赖。
+
+```bash
+python scripts/check_figure_map.py examples/figure-map/before.tsv examples/figure-map/after.tsv examples/figure-map/moves.tsv
+```
+
+## 其他制图经验
 
 - **作者偏好与返工总结**：[完整记录](references/session-lessons.md)。专业简洁，不走手绘风；普通文字默认纯黑、常规字重；增加信息密度时补机制和证据，保留认可版做局部修订。
 - **资源图集与不完整年度**：[本轮经验](references/session-lessons.md#6-2026-10-11资源图集与检索图的进一步经验)、[通用画法](references/evidence-design.md#resource-galleries-and-time-trends)。按主流技术和真实图像可读性选实例；YTD 与完整年度区分，保留真实值；资源 gallery 与检索证据按科学问题分图。
@@ -17,7 +29,7 @@
 - **13 篇范文的设计模式**：[图号与来源](references/paper-patterns.md)。逐篇区分 NBME、Nature Methods、ICLR、NeurIPS 和预印本，记录借鉴什么、不能移植什么。
 - **密集而可读的导出**：[混合矢量/位图](references/export-and-check.md#hybrid-vectorraster-figures)。点阵和图像可以嵌入 PNG，文字与流程保持矢量；不靠删点缩小文件。
 
-历史上的“三/四张主图”“流程占 2/5”“高度放大 1.5 倍”“改用环形图”均作为局部决策记录，**不是所有任务的硬性模板**。这次更新归纳已有图页检查和审阅经验，没有新做一轮文献系统综述。
+历史上的“三/四张主图”“流程占 2/5”“高度放大 1.5 倍”“改用环形图”均作为局部决策记录，**不是所有任务的硬性模板**。27 篇是有针对性的版式比较样本，频数不代表期刊配额。
 
 ## 已有设计基础
 

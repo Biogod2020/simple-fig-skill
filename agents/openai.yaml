@@ -1,4 +1,4 @@
 interface:
   display_name: "Simple Fig"
-  short_description: "Clear scientific figures with concrete methods and evidence"
-  default_prompt: "Use $simple-fig-skill to refine my results and existing assets into information-rich paper figures with concrete methods, concise direct labels, and a restrained published-paper style."
+  short_description: "Design scientific figures and organize supporting evidence"
+  default_prompt: "Use $simple-fig-skill to organize the main and supporting evidence, then refine my existing assets into clear scientific figures with direct labels and publication-size checks."

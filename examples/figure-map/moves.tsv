@@ -1,0 +1,6 @@
+before	after	role	anchor	reason
+F1a	F1a	core	F1	Keep both totals with their common denominator.
+F1b	F1b	context	F1	Show what was held fixed.
+F1c	F1c S1*	boundary	F1	Keep all five signed differences together including E, with the five full axes reserved for inspection.
+F1d	F1b	context	F1	Merge the reference definition into the design diagram.
+F1e	-	redundant	-	Delete a second copy of the same instructions.
